@@ -1,0 +1,13 @@
+# Ask the user to choose a subject
+subject = input("Please choose a subject (e.g., Math, English, Science): ")
+
+# Check the input and respond
+if subject.lower() == "math":
+    print("You have chosen Mathematics")
+elif subject.lower() == "english":
+    print("You have chosen English")
+elif subject.lower() == "science":
+    print("You have chosen Science")
+else:
+    print(f"You have chosen {subject}")
+

@@ -1,0 +1,13 @@
+from tkinter import *
+root =Tk()
+root.tittle("registration")
+root.geometry("600*470")
+root.resicable("False,False")
+label(root, text= "pythonForm", font="arial", 27).pack(pady =50)
+label(text="Name",font =23).place(*900,y=150)
+nameValue=StringVar()
+phoneValue=""
+genderValue=""
+emailValue=""
+nameEntry=Entry(root, textvariable=nameValue, width=30,bd=2, font=("Arial", 20))
+nameEntry=place (*=200,y=150)

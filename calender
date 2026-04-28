@@ -1,0 +1,6 @@
+import calendar
+print ("welcome,this calendar")
+name = int(input("enter the year of your choice: "))
+mycal = calendar.calendar(name)
+print(mycal)
+print("THANK U FOR USING OUR APPLICATION")

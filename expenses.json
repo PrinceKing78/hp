@@ -1,0 +1,24 @@
+{
+    "users": {
+        "prince": "123abc",
+        "enock": "234abc"
+    },
+    "expenses": {
+        "prince": [
+            {
+                "category": "shoes",
+                "amount": 10000.0
+            }
+        ],
+        "enock": [
+            {
+                "category": "ball",
+                "amount": 1000.0
+            },
+            {
+                "category": "soks",
+                "amount": 1000.0
+            }
+        ]
+    }
+}

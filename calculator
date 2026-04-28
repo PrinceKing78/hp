@@ -1,0 +1,3 @@
+from tkinter import Tk,Entry,Button,Label,StringVar
+root =Tk()
+root.mainloop()

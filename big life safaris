@@ -1,0 +1,40 @@
+import tkinter as tk
+from tkinter import ttk
+from PIL import Image, ImageTk  # Pillow library for image handling
+
+# Create main window
+root = tk.Tk()
+root.title("Tourism Promotion")
+
+# Load and display image (replace 'safari.jpg' with your actual image file)
+try:
+    img = Image.open("safari.jpg")   # put your safari image in the same folder
+    img = img.resize((600, 350))     # resize for display
+    photo = ImageTk.PhotoImage(img)
+    img_label = tk.Label(root, image=photo)
+    img_label.pack(pady=10)
+except Exception as e:
+    tk.Label(root, text="Image not found. Please add safari.jpg").pack()
+
+# Company info frame
+info_frame = tk.Frame(root, bg="beige")
+info_frame.pack(fill="x", padx=20, pady=10)
+
+# Contact details
+details = [
+    ("Phone:", "+255 754 834 152"),
+    ("Email:", "info@biglifesafari.com"),
+    ("Website:", "www.biglifesafari.com"),
+    ("Location:", "Makao Mapya Tanzania Arusha, 23104")
+]
+
+for label, value in details:
+    row = tk.Frame(info_frame, bg="beige")
+    row.pack(fill="x", pady=2)
+    tk.Label(row, text=label, width=10, anchor="w", bg="beige", font=("Arial", 12, "bold")).pack(side="left")
+    tk.Label(row, text=value, anchor="w", bg="beige", font=("Arial", 12)).pack(side="left")
+
+# Tagline
+tk.Label(root, text="Discover • Connect • Experience", font=("Arial", 14, "italic"), fg="darkgreen").pack(pady=10)
+
+root.mainloop()
